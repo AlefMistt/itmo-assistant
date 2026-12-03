@@ -1,0 +1,6 @@
+aiogram>=3.28,<4
+aiosqlite>=0.20
+python-dotenv>=1.0
+# На Windows в Python нет базы часовых поясов IANA — без этого пакета ZoneInfo не работает
+tzdata
+pytest>=8.0

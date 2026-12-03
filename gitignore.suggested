@@ -1,0 +1,40 @@
+# Merge with the existing .gitignore after checking actual project layout.
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+# Local databases and SQLite sidecars
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+# Local runtime artifacts
+*.log
+logs/
+backups/
+*.bak
+*.zip
+*.7z
+*.tar.gz
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# IDE and local OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
